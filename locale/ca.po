@@ -53,3 +53,7 @@ msgstr "la quantitat de:"
 msgctxt "model:ir.action,name:report_receipt"
 msgid "Receipt"
 msgstr "Rebut"
+
+msgctxt "field:account.payment,amount_literal:"
+msgid "Amount Literal"
+msgstr "Import en lletres"
